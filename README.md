@@ -2,6 +2,8 @@
 
 A clean, premium, and fully responsive navigation menu with a smooth dark overlay and an interactive changing hamburger icon. Built using modern CSS and HTML.
 
+`Documentation Update (2026): Added live deployment link -`  https://udaybodana-dev.github.io/animated-navigation/
+
 ---
 
 ## ✨ Features
